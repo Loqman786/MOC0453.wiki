@@ -1,4 +1,4 @@
-![](C:\Users\moham\OneDrive\Documents\GitHub\MOC0453\ConsoleAppProject\App01\screenshots)# App01: Distance Converter
+# App01: Distance Converter
 ## Description
 This App allows the user to convert distances measured in one unit of distance into another unit of distance, for example it will convert a distance measured in miles into the same distance measured in feet.
 
@@ -48,7 +48,7 @@ Only one of the the following features is required to achieve an outstanding app
 One Sample Conversion with valid data
 *The student must replace this screenshot with a similar one containing their name.*
 
-![Screen Shot]("C:\Users\moham\OneDrive\Documents\GitHub\MOC0453\ConsoleAppProject\App01\screenshots")
+![Screen Shot]("https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App01/screenshots/Test%201.jpg")
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
