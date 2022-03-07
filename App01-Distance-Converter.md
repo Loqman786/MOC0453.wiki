@@ -88,8 +88,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
+1. Could add more units so there is more variety of units
+2. Could add a feature where if a value is incorrect I can get the system to convert it into a different unit.
+3. Another improvement I could make is when a whole number instead of a long decimal number for example (14484150 and not 1.4484150)
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
