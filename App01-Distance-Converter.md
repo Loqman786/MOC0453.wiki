@@ -46,13 +46,13 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
+*The student must replace this screenshot with a similar one containing their name.*
 
-![Screen Shot]("C:\Users\moham\OneDrive\Documents\GitHub\MOC0453\ConsoleAppProject\App01\screenshots\Test 1.jpg")
+![Screen Shot]("C:\Users\moham\OneDrive\Documents\GitHub\MOC0453\ConsoleAppProject\App01\screenshots")
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
-and the system display a sensible error message and prompts the user again.
+and the system displays a sensible error message and prompts the user again.
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
