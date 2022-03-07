@@ -57,7 +57,7 @@ and the system displays a sensible error message and prompts the user again.
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-### Screen Shot 4
+### Screen Shot 4 (https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App01/screenshots/test-3.jpg)
 Screen shots showing that the outstanding features are working
 
 ## Feature Testing
