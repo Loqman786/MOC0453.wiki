@@ -51,7 +51,7 @@ One Sample Conversion with valid data
 ![Screen Shot 1](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App01/screenshots/Test-1.jpg)
 ### Screen Shot 2 
 Entering an invalid distance. 
-This should show a user entering an invalid number (https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App01/screenshots/Test-2.jpg)
+This should show a user entering an invalid number ![Screenshot 2]  (https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App01/screenshots/Test-2.jpg)
 and the system displays a sensible error message and prompts the user again.
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
