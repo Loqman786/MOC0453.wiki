@@ -55,6 +55,7 @@ This should show a user entering an invalid number
 ![Screenshot 2](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App01/screenshots/Test-2.jpg)
 and the system displays a sensible error message and prompts the user again.
 ### Screen Shot 3
+![Invalid Input](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App01/screenshots/Test-4.jpg)
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
 ### ![Screen Shot 4](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App01/screenshots/test-3.jpg)
