@@ -92,4 +92,4 @@ For the advanced features there should be 6 unit tests and the screen shot below
 2. Could add a feature where if a value is incorrect I can get the system to convert it into a different unit.
 3. Another improvement I could make is when a whole number instead of a long decimal number for example (14484150 and not 1.4484150)
 4. When someone is trying to exit my system I have made it to it usually says "press any key to exit" however the only key that works is the enter key.
-5. Improvement, Extension or limitation
+5. If I had further experience I would be able to improve error handling
