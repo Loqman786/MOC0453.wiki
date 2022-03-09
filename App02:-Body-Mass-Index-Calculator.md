@@ -84,5 +84,5 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 1. I could have tried to add more units to help with variations
 2. It should give a clearer answer of what the BMI is.
 3. Could help to know if the person has any health conditions as to why the BMI might be higher than usual
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+4. being able to calculate your weight in other units and, not just KGS.
+5. I could make a database of people that have tried to use the BMI Calculator so I could improve it later on
