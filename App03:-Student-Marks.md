@@ -40,8 +40,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The app could use a Gui to input data
+2. The app can give you instant grades compared to marks as soon as you input the grades and choose 2 on the menu afterward.
+3. It would be better if you did not have to implement grades for all 10 students at the same time
+4. If I could show grades at the same section as marks it might make thing a little bit clearer
+5. Should add a code that allows me to add and remove students from the list.
