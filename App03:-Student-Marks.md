@@ -34,7 +34,7 @@ The first version of this application will allow a tutor to enter a single mark 
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
 ![App03](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App03/screenshots/Student%20marks%20screenshot.png)
-![App03](![App03](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App03/screenshots/Student%20marks%20screenshot.png))
+![App03](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App03/screenshots/Student%20marks%20screenshot.png)
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
