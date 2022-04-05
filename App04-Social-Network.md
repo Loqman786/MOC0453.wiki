@@ -23,19 +23,35 @@ The user can:-
 8. Like and unlike a particular post.
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+![Case diagram](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App04/UMLCase.png)
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App04/ClassDiagram.png)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+![img1](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App04/Image%201.png)
+
+![img2](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App04/image%202.png)
+
+![im3](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App04/image%203.png)
+
+![img4](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App04/image%204.png)
+
+![im5](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App04/image%205.png)
+
+![img6](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App04/image%206.png)
+
+![img7](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App04/image%207.png)
+
+![img8](https://github.com/Loqman786/MOC0453/blob/master/ConsoleAppProject/App04/image%208.png)
+
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. make it look better
+2. add account system
+3. add icons for each user or like user display
+4. use brighter color
+5. Improvement to make it online web-based
 
