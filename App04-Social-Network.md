@@ -49,9 +49,9 @@ The user can:-
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. make it look better
-2. add account system
+1. make it look better, by adding people using their IDS
+2. add account system, for example, login and password
 3. add icons for each user or like user display
-4. use brighter color
+4. use brighter color because it is a little hard to read
 5. Improvement to make it online web-based
 
